@@ -1,6 +1,6 @@
 ### Dashboard Analysis
 
-The dashboard indicates that the society being analyzed is in a state of **reified consciousness**, but at a very low level (8.4%). This suggests that while the population largely accepts the current socio-economic system as "natural," that belief is fragile and eroding.
+The dashboard indicates that the society being analyzed (USA) is in a state of **reified consciousness**, but at a very low level (8.4%). This suggests that while the population largely accepts the current socio-economic system as "natural," that belief is fragile and eroding.
 
 Here’s a breakdown of the story the data tells:
 
